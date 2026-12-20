@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vadaketh House · Singapore</title>
+<meta name="theme-color" content="#172c24"><meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="description" content="Walk through a two-storey Singapore garden house. Explore 24 room studies, the floor plans and a furnished 3D model.">
+<link rel="canonical" href="https://jasonsingh826.github.io/vadaketh-house/"><meta property="og:url" content="https://jasonsingh826.github.io/vadaketh-house/"><meta property="og:title" content="Vadaketh House"><meta property="og:description" content="A Singapore home for three generations. Explore the garden, rooms and 3D walk."><meta property="og:image" content="https://jasonsingh826.github.io/vadaketh-house/social.jpg">
+<link rel="icon" href="mark.svg"><link rel="preload" as="font" type="font/woff" href="serif.woff" crossorigin>
+<link rel="stylesheet" href="house.css">
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="pa" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+<symbol id="pe" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="pd" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
+<symbol id="px" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+<symbol id="pm" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+<symbol id="pplay" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3v18l15-9z"/></symbol>
+<symbol id="logo" viewBox="0 0 64 39"><path d="M1 19H63M7 18V3H51V36M11 3V18M15 3V18M19 3V18M23 3V18M27 3V18M31 3V18M38 19V36M5 36H60M9 19V36M57 19V36"/></symbol>
+</svg>
+<header id="topbar">
+<a class="mark" href="#home" aria-label="Vadaketh House home"><svg><use href="#logo"/></svg></a>
+<nav id="nav" aria-label="Main navigation"><a href="#gallery">Gallery</a><a href="#plans">Floor plans</a><a href="#materials">Materials</a><a href="#files">Downloads</a></nav>
+<a class="pill linebtn" href="walk.html">Explore in 3D <svg><use href="#pe"/></svg></a>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg><use href="#pm"/></svg></button>
+</header>
+<main>
+<section class="hero" id="home" aria-label="Featured views">
+<div class="stage"><img id="heroPic" src="garden.webp" sizes="100vw" srcset="garden-m.webp 940w, garden.webp 1536w" alt="The covered garden lounge behind a lawn in dappled light" fetchpriority="high"><img id="otherPic" alt=""></div>
+<div class="heroInner">
+<div class="intro"><div class="eyebrow ruled">Singapore &nbsp; / &nbsp; Residential concept</div>
+<h1>Vadaketh House</h1>
+<p>A home for three generations, gathered around a garden.</p>
+<div class="actions"><a class="pill primary" href="walk.html?tour=1"><svg><use href="#pplay"/></svg> Play guided tour</a>
+<a class="jump" href="#gallery">View rooms <svg class="down"><use href="#pa"/></svg></a></div></div>
+<div class="featureBar"><div id="featureText" aria-live="polite">From the lawn</div><div class="featureControls"><span id="heroIndex">01</span><span class="track"><i></i></span><span>05</span>
+<button class="circle prev" id="heroPrev" aria-label="Previous featured view"><svg><use href="#pa"/></svg></button><button class="circle" id="heroNext" aria-label="Next featured view"><svg><use href="#pa"/></svg></button></div></div>
+</div></section>
+<section id="gallery" class="pad">
+<div class="sectionHead"><div><div class="eyebrow ruled">01 &nbsp; / &nbsp; Room gallery</div><h2>Through the house</h2></div>
+<p>Follow the shaded path under the library, past the dining table and out to the lawn. Each AI finish study opens directly into its room in the 3D model.</p></div>
+<div class="lineup"><div class="filters" id="galleryFilters" role="group" aria-label="Filter rooms"><button aria-pressed="true">All</button><button>Arrival</button><button>Living &amp; garden</button><button>Bedrooms</button><button>Kitchen &amp; service</button><button>Library &amp; stairs</button></div><span id="viewCount" class="counter"></span></div>
+<div class="grid" id="cards"></div>
+<div class="center"><button class="pill border" id="showMore">View all 24 rooms</button></div>
+</section>
+<section id="plans" class="pad shaded"><div class="sectionHead"><div><div class="eyebrow ruled">02 &nbsp; / &nbsp; Floor plans</div><h2>Two floors, one garden</h2></div>
+<p>Choose a room on the plan to see the view inside. The drawings follow the design model. Boundaries and tree positions still need a site survey.</p></div>
+<div class="lineup"><div class="filters" id="floors" role="group" aria-label="Select floor"><button aria-pressed="true">Ground floor</button><button aria-pressed="false">Upper floor</button></div>
+<button class="jump" id="largePlan">Enlarge plan <svg><use href="#pe"/></svg></button></div>
+<div class="planArea"><div id="map"><img alt="Plan of the ground floor with garden and dining pavilion" src="ground.png" loading="lazy" width="1800" height="1103"><div id="pins"></div></div>
+<div class="planSide"><select id="roomSelect" aria-label="Select a room on this floor"></select>
+<button id="roomPhoto" aria-label="Open selected room"><img id="picked" alt="" loading="lazy"><span class="circle"><svg><use href="#pe"/></svg></span></button>
+<div class="label" id="pickedTag">AI finish study</div>
+<h3 id="pickedTitle"></h3><p id="pickedInfo"></p>
+<a class="jump" id="enterRoom">Enter room in 3D <svg><use href="#pe"/></svg></a></div></div></section>
+<section class="walkBand">
+<img src="walk.webp" loading="lazy" alt="The planted entrance walk beneath the library">
+<div><div class="eyebrow ruled">03 &nbsp; / &nbsp; 3D walkthrough</div><h2>Under the library</h2>
+<p>Start at the gate and walk at your own pace, or take the four-minute tour through both floors.</p>
+<div class="actions"><a class="pill primary" href="walk.html">Enter the house <svg><use href="#pe"/></svg></a><a class="jump" href="walk.html?tour=1"><svg><use href="#pplay"/></svg> Play tour</a></div></div></section>
+<section class="pad" id="materials"><div class="sectionHead"><div><div class="eyebrow ruled">04 &nbsp; / &nbsp; Materials</div><h2>Stone, teak &amp; cane</h2></div>
+<p>Dark frames and pale walls take their cue from Singapore’s black-and-white houses. Shaded verandahs, timber screens and woven seats bring a little of Kerala into the rooms.</p></div>
+<div class="palette"><div class="materialScene"><img id="matScene" alt="" loading="lazy"><span id="matCaption"></span></div><div id="samples"></div></div>
+</section>
+<section class="pad dark" id="files"><div class="sectionHead"><div><div class="eyebrow ruled">05 &nbsp; / &nbsp; Downloads</div><h2>Project files</h2></div>
+<p>Share the illustrated guide for a design review. The editable model includes furniture, planting, lights and the walkthrough cameras.</p></div>
+<a class="fileRow" href="house.pdf" download="Vadaketh-House.pdf"><span>Room guide &amp; floor plans</span><small>PDF &nbsp; · &nbsp; 11 MB</small><span class="circle"><svg><use href="#pd"/></svg></span></a>
+<button class="fileRow" id="getModel"><span>Furnished 3D model</span><small id="fileSize" aria-live="polite">BLEND &nbsp; · &nbsp; 40 MB</small><span class="circle"><svg><use href="#pd"/></svg></span></button>
+<p id="downloadHelp" role="status">In Blender, open the file and press Space for the tour. Pause and choose Render → Render Image for the full lighting.</p>
+<footer><a class="mark" href="#home" aria-label="Home"><svg><use href="#logo"/></svg> Vadaketh House</a><a class="jump" href="#home">Back to top <svg class="up"><use href="#pa"/></svg></a></footer>
+</section></main>
+<dialog id="viewer" aria-labelledby="modalTitle"><div class="modalBody">
+<div class="viewerTop"><span id="pos"></span><span id="credit"></span><button class="circle" id="close" aria-label="Close viewer"><svg><use href="#px"/></svg></button></div>
+<div class="photo" id="photo"><img id="focusImg" alt=""><button class="circle prev" id="before" aria-label="Previous image"><svg><use href="#pa"/></svg></button><button class="circle" id="after" aria-label="Next image"><svg><use href="#pa"/></svg></button></div>
+<div class="viewerBottom"><div><h3 id="modalTitle"></h3><p id="explain"></p></div><div class="compare"><button id="match" class="pill border">Blender render</button><a id="stepIn" class="pill primary">Enter in 3D <svg><use href="#pe"/></svg></a></div></div>
+</div></dialog>
+<dialog id="openPlan" aria-label="Enlarged floor plan"><div class="planTop"><span id="largeLabel"></span><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="exitPlan" aria-label="Close plan"><svg><use href="#px"/></svg></button></div><div class="bigMap"><img alt=""></div></dialog>
+<script src="rooms.js"></script><script src="house.js"></script>
+</body></html>
